@@ -2,8 +2,6 @@
 
 The core orchestration engine for **LayoutCraft**, a SaaS platform for generating high-fidelity, dimensionally accurate marketing assets using AI. This service bridges the gap between generative models and production-ready design by enforcing strict layout constraints that diffusion models cannot achieve on their own.
 
-**Live SaaS:** [https://layoutcraft.tech](https://layoutcraft.tech)
-
 ---
 
 ## The Engineering Problem
